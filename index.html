@@ -1,106 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/jpg" href="yphclogo.jpg">    
-    <title>About Us | YPHC</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="navigation.css">
-    <link rel="stylesheet" href="about.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Youth Public Health Collaborative (YPHC)</title>
+  <meta name="description" content="YPHC is a global youth-led organization where students research health issues, run awareness campaigns and teach their communities.">
+  <link rel="canonical" href="https://youthpublichealthcollaborative.vercel.app/">
+  <meta name="theme-color" content="#0f2740">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Youth Public Health Collaborative">
+  <meta property="og:title" content="Youth Public Health Collaborative (YPHC)">
+  <meta property="og:description" content="YPHC is a global youth-led organization where students research health issues, run awareness campaigns and teach their communities.">
+  <meta property="og:url" content="https://youthpublichealthcollaborative.vercel.app/">
+  <meta property="og:image" content="https://youthpublichealthcollaborative.vercel.app/assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/papers.js" defer></script>
+  <script src="assets/js/research.js" defer></script>
 </head>
 <body>
-
-    <div class="navigation-menu">
-        <input class="button" type="checkbox" id="menu-toggle">
-        <label for="menu-toggle">
-            <div class="navigation">
-                <div class="line1 b"></div>
-                <div class="line2 b"></div>
-                <div class="line3 b"></div>
-            </div>
-        </label>
-        <div class="menu">
-            <div class="items">
-                <ul>
-                    <li class="item"><a href="home.html">Home</a></li>
-                    <li class="item"><a href="index.html">About</a></li>
-                    <li class="item"><a href="impact.html">Our Impact</a></li>
-                    <li class="item"><a href="programs.html">Programs</a></li>
-                    <li class="item"><a href="research.html">Research</a></li>
-                    <li class="item"><a href="join.html">Join Us</a></li>
-                    <li class="item"><a href="contact.html">Contact Us</a></li>
-                </ul>
-            </div>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="YPHC home">
+        <img src="assets/img/yphc-logo.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">YPHC</span>
+          <span class="brand-full">Youth Public Health Collaborative</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSep7vzRyAFKUgkrgBvCg4aMn72kwv9LZfO0Vcc4HDn1TnbSOg/viewform?usp=send_form" target="_blank" rel="noopener">Apply now</a>
+      </nav>
     </div>
+  </header>
 
+  <main id="main">
     <section class="hero">
-        <div class="hero-text">
-            <h1>Our Story</h1>
-            <p>Empowering Youth. Expanding Opportunity. Advancing Public Health.</p>
+      <div class="container">
+        <div class="hero-copy">
+          <h1>Students doing real public health work in 20 countries.</h1>
+          <p class="lead">The Youth Public Health Collaborative is a youth-led organization where students research health issues, run awareness campaigns and teach their communities. Members work in structured teams and leave with work they can point to.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="join.html">Join YPHC</a>
+            <a class="btn btn-secondary" href="research.html">Read our research</a>
+          </div>
         </div>
+        <figure class="hero-map" data-hero-map>
+          <img src="assets/img/world-map.svg" alt="World map highlighting the 20 countries where YPHC has members" width="2000" height="857">
+          <figcaption><span class="key-swatch" aria-hidden="true"></span>Countries with YPHC members</figcaption>
+        </figure>
+        <dl class="figures figures-on-hero">
+      <div class="figure"><dt>Countries reached</dt><dd data-count="20">20</dd></div>
+      <div class="figure"><dt>U.S. states</dt><dd data-count="25">25</dd></div>
+      <div class="figure"><dt>Members worldwide</dt><dd data-count="150">150</dd></div>
+      <div class="figure"><dt>People reached</dt><dd data-count="2800">2,800</dd></div>
+    </dl>
+      </div>
     </section>
 
-    <section class="about-container">
-        <div class="about-text">
-            <h1>What is YPHC?</h1>
-            <p>
-                The Youth Public Health Collaborative (YPHC) was founded to address two critical challenges: the need for stronger public health engagement and the limited accessibility of meaningful STEM opportunities for students.
-            </p>
-            <p>
-                Many students face financial or institutional barriers that prevent them from gaining research and leadership experience. YPHC bridges these gaps by providing an inclusive, student-led platform where youth can collaborate internationally on real-world health initiatives.
-            </p>
+    <section class="section">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <h2>Three departments, each with real deliverables</h2>
+            <p>Every member joins a department. Each one produces work that reaches people outside YPHC.</p>
+          </div>
+          <a class="text-link" href="programs.html">Explore programs</a>
         </div>
-        <div class="about-button">
-            <a href="impact.html" class="about-btn">Learn about our Impact</a>
+        <div class="columns">
+          <article class="column">
+            <h3><span class="leaf-mark" aria-hidden="true"></span>Research</h3>
+            <p>Literature reviews, data projects and research papers focused on community health and health equity.</p>
+          </article>
+          <article class="column">
+            <h3><span class="leaf-mark" aria-hidden="true"></span>Advocacy &amp; Education</h3>
+            <p>Campaigns, workshops and lessons that improve health literacy in schools and communities.</p>
+          </article>
+          <article class="column">
+            <h3><span class="leaf-mark" aria-hidden="true"></span>Media</h3>
+            <p>Design, social media and storytelling that turn complex health findings into education people share.</p>
+          </article>
         </div>
+      </div>
     </section>
 
-    <hr class="hr">
-
-    <section class="mission">
-        <h1>Mission & Vision</h1>
-        <div class="mission-points">
-            <div class="point">
-                <h3>Our Mission</h3>
-                <p>To empower youth worldwide to improve public health outcomes through accessible education, research, and advocacy.</p>
-            </div>
-            <div class="point">
-                <h3>Our Vision</h3>
-                <p>A world where every motivated student has access to STEM opportunities and plays an active role in shaping global health.</p>
-            </div>
+    <section class="section section-mist">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <h2>Recent research by our members</h2>
+            <p>Student teams write and review papers on topics from women’s health to neuroscience.</p>
+          </div>
+          <a class="text-link" href="research.html">All research</a>
         </div>
+        <ol class="paper-index" data-paper-index data-limit="3"></ol>
+        <noscript><p><a href="research.html">See all research papers</a></p></noscript>
+      </div>
     </section>
 
-    <hr class="hr">
-
-    <section class="values">
-        <h1 style="text-align: center;">Core Values</h1>
-        <div class="mission-points">
-            <div class="point">🤝 <strong>Collaboration</strong><br>Building meaningful global connections.</div>
-            <div class="point">🌱 <strong>Accessibility</strong><br>Low-barrier opportunities for all students.</div>
-            <div class="point">🎉 <strong>Service</strong><br>Improving community health literacy.</div>
-        </div>
+    <section class="section">
+      <div class="container quotes">
+        <figure class="quote">
+          <blockquote><p>What I love most about YPHC is that it gives me the opportunity to turn my passion for healthcare into action.</p></blockquote>
+          <figcaption><strong>Isabelle Cruz</strong>Chapter founder, YPHC Windermere</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>I joined YPHC because I wanted to be part of something meaningful where I could make a real impact, especially in areas like research, leadership, and community service.</p></blockquote>
+          <figcaption><strong>Isha Shrihari</strong>Director of Media and school chapter president</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <hr class="hr">
-
-    <section style="text-align: center; padding-bottom: 60px;">
-        <h2>Ready to make a difference?</h2>
-        <div style="margin-top: 30px;">
-            <a class="directory-btn" href="join.html" style="display: inline-block;">Apply to Join YPHC</a>
+    <section class="section section-ink">
+      <div class="container cta-band">
+        <div>
+          <h2>Bring YPHC to your school</h2>
+          <p>Chapter founders organize local events, lead a team of peers and represent YPHC in their community, with official branding, project toolkits and support from our executive team.</p>
         </div>
+        <div class="btn-row">
+          <a class="btn btn-light" href="join.html#chapters">Start a chapter</a>
+          <a class="btn btn-ghost-light" href="impact.html#chapters">Read chapter stories</a>
+        </div>
+      </div>
     </section>
+  </main>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <p>© <span id="y"></span> Youth Public Health Collaborative (YPHC)</p>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a class="footer-brand" href="index.html">
+            <img src="assets/img/yphc-logo.png" alt="" width="48" height="48">
+            <span>Youth Public Health Collaborative</span>
+          </a>
+          <p>A global, youth-led organization advancing public health education, advocacy and research, and widening access to STEM opportunities.</p>
         </div>
-    </footer>
-
-    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+        <div>
+          <h2>Organization</h2>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="research.html">Research</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get involved</h2>
+          <ul>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="join.html">Join YPHC</a></li>
+            <li><a href="join.html#chapters">Start a chapter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:yphc.org@email.com">yphc.org@email.com</a></li>
+            <li><a href="https://www.instagram.com/yphc" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="contact.html">Contact page</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Youth Public Health Collaborative (YPHC)</p>
+        <p>Map data adapted from Simplemaps (MIT License)</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

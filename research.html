@@ -1,85 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/jpg" href="yphclogo.jpg">
-    <title>Research | YPHC</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Inter:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="navigation.css">
-    <link rel="stylesheet" href="research.css">
-    <link rel="stylesheet" href="home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | YPHC</title>
+  <meta name="description" content="Student-led research papers by YPHC members, contributing to public health knowledge.">
+  <link rel="canonical" href="https://youthpublichealthcollaborative.vercel.app/research.html">
+  <meta name="theme-color" content="#0f2740">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Youth Public Health Collaborative">
+  <meta property="og:title" content="Research | YPHC">
+  <meta property="og:description" content="Student-led research papers by YPHC members, contributing to public health knowledge.">
+  <meta property="og:url" content="https://youthpublichealthcollaborative.vercel.app/research.html">
+  <meta property="og:image" content="https://youthpublichealthcollaborative.vercel.app/assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/papers.js" defer></script>
+  <script src="assets/js/research.js" defer></script>
 </head>
-
-<body class="sticky-footer-page">
-
-    <div class="navigation-menu">
-        <input class="button" type="checkbox" id="menu-toggle" style="display:none;">
-        <label for="menu-toggle">
-            <div class="navigation">
-                <div class="line1 b"></div>
-                <div class="line2 b"></div>
-                <div class="line3 b"></div>
-            </div>
-        </label>
-        <div class="menu">
-            <div class="items">
-                <ul>
-                    <li><a href="home.html">Home</a></li>
-                    <li><a href="index.html">About</a></li>
-                    <li><a href="impact.html">Our Impact</a></li>
-                    <li><a href="programs.html">Programs</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="join.html">Join Us</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                </ul>
-            </div>
-        </div>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="YPHC home">
+        <img src="assets/img/yphc-logo.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">YPHC</span>
+          <span class="brand-full">Youth Public Health Collaborative</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="research.html" aria-current="page">Research</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSep7vzRyAFKUgkrgBvCg4aMn72kwv9LZfO0Vcc4HDn1TnbSOg/viewform?usp=send_form" target="_blank" rel="noopener">Apply now</a>
+      </nav>
     </div>
+  </header>
 
-    <header class="research-header">
-        <div class="header-content">
-            <span class="kicker">Scholarly Work</span>
-            <h1>Research Gallery</h1>
-            <p>Student-led publications contributing to global public health knowledge.</p>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-split">
+        <div>
+          <span class="crumb">Research</span>
+          <h1>Student research for public health</h1>
+          <p class="lead">Papers written by YPHC research teams. Each team works with a lead author to review the evidence on a health question and present it clearly.</p>
         </div>
-    </header>
-    <main class="research-container">
-        <div class="research-grid" id="researchGrid">
-            <!-- JavaScript generates all paper cards here -->
-        </div>
-    </main>
+        <dl class="figures" style="--cols: 2">
+      <div class="figure"><dt>Completed papers</dt><dd data-count="3">3</dd></div>
+      <div class="figure"><dt>Papers in progress</dt><dd data-count="24">24</dd></div>
+    </dl>
+      </div>
+    </section>
 
-    <div id="paperModal" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal()">&times;</span>
-            <div class="modal-body">
-                <div id="modalFlyer" class="modal-flyer"></div>
-                <div class="modal-text">
-                    <h2 id="modalTitle">Paper Title</h2>
-                    <p id="modalLead" class="leader"></p>
-                    <p id="modalTeam" class="team-mini"></p>
-                    <hr>
-                    <p id="modalDescription">Detailed abstract or description of the research findings goes here.</p>
-                    <a href="#" id="modalLink" class="view-paper-btn" target="_blank">View Full Paper (PDF)</a>
-                </div>
-            </div>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Completed papers</h2>
         </div>
+        <ol class="paper-list" data-paper-list></ol>
+        <noscript><p>Turn on JavaScript to see the list of papers.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section-ink">
+      <div class="container cta-band">
+        <div>
+          <h2>Write with us</h2>
+          <p>Research teams are open to members who want to learn how to review literature, analyze data and write for publication.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-light" href="join.html">Join the research team</a>
+          <a class="btn btn-ghost-light" href="programs.html">How departments work</a>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="paper-dialog" id="paper-dialog" aria-labelledby="paper-dialog-title">
+      <div class="dialog-body">
+        <button class="dialog-close" type="button" data-close aria-label="Close">
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg>
+        </button>
+        <span class="paper-field" data-field></span>
+        <h2 id="paper-dialog-title" data-title></h2>
+        <div data-meta></div>
+        <p class="abstract" data-summary></p>
+        <div class="btn-row">
+          <a class="btn btn-primary" data-link href="#" target="_blank" rel="noopener">Open full paper <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+          <button class="btn btn-secondary" type="button" data-close>Close</button>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a class="footer-brand" href="index.html">
+            <img src="assets/img/yphc-logo.png" alt="" width="48" height="48">
+            <span>Youth Public Health Collaborative</span>
+          </a>
+          <p>A global, youth-led organization advancing public health education, advocacy and research, and widening access to STEM opportunities.</p>
+        </div>
+        <div>
+          <h2>Organization</h2>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="research.html">Research</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get involved</h2>
+          <ul>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="join.html">Join YPHC</a></li>
+            <li><a href="join.html#chapters">Start a chapter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:yphc.org@email.com">yphc.org@email.com</a></li>
+            <li><a href="https://www.instagram.com/yphc" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="contact.html">Contact page</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Youth Public Health Collaborative (YPHC)</p>
+        <p>Map data adapted from Simplemaps (MIT License)</p>
+      </div>
     </div>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <p>© <span id="y"></span> Youth Public Health Collaborative (YPHC)</p>
-        </div>
-    </footer>
-
-    <script src="research.js"></script>
-    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  </footer>
 </body>
-
 </html>
