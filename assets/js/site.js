@@ -60,6 +60,71 @@
     counters.forEach(function (el) { el.textContent = "0"; io.observe(el); });
   }
 
+
+  /* ---- hero headline: cycle through words (21st.dev style animated hero) ---- */
+  document.querySelectorAll("[data-rotator]").forEach(function (rot) {
+    var words = rot.querySelectorAll(".rotator-word");
+    if (words.length < 2 || reduceMotion) return;
+    var i = 0;
+    words[0].classList.add("is-current");
+    rot.classList.add("is-running");
+    setInterval(function () {
+      if (document.hidden) return;
+      words[i].classList.remove("is-current");
+      words[i].classList.add("is-leaving");
+      var prev = words[i];
+      setTimeout(function () { prev.classList.remove("is-leaving"); }, 700);
+      i = (i + 1) % words.length;
+      words[i].classList.add("is-current");
+    }, 2400);
+  });
+
+  /* ---- container scroll: a screen that tilts flat as it scrolls into view ---- */
+  var tilts = document.querySelectorAll("[data-scroll-tilt]");
+  if (tilts.length && !reduceMotion) {
+    var ticking = false;
+    var update = function () {
+      ticking = false;
+      var vh = window.innerHeight;
+      tilts.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        // 0 when the top of the card enters at the bottom, 1 when it reaches 15% from the top
+        var p = (vh - r.top) / (vh * 0.85);
+        p = Math.max(0, Math.min(1, p));
+        el.style.setProperty("--tilt", (1 - p).toFixed(3));
+      });
+    };
+    var onTilt = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    update();
+    window.addEventListener("scroll", onTilt, { passive: true });
+    window.addEventListener("resize", onTilt);
+  }
+
+  /* ---- star field behind the home hero (drawn once) ---- */
+  document.querySelectorAll("canvas[data-stars]").forEach(function (cv) {
+    var draw = function () {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var w = cv.clientWidth, h = cv.clientHeight;
+      cv.width = w * dpr; cv.height = h * dpr;
+      var ctx = cv.getContext("2d");
+      ctx.scale(dpr, dpr);
+      var seed = 7;
+      var rand = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+      var n = Math.round((w * h) / 2600);
+      for (var k = 0; k < n; k++) {
+        var x = rand() * w, y = rand() * h, big = rand() > 0.94;
+        ctx.globalAlpha = 0.25 + rand() * 0.6;
+        ctx.fillStyle = rand() > 0.85 ? "#cfe3ff" : "#ffffff";
+        ctx.beginPath();
+        ctx.arc(x, y, big ? 1.3 : 0.6 + rand() * 0.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    };
+    draw();
+    var t;
+    window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(draw, 200); });
+  });
+
   /* ---- world map: swap the <img> for inline SVG so it can be styled and animated ---- */
   window.YPHC = window.YPHC || {};
   window.YPHC.inlineMap = function (holder) {
